@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鞠婧祎ai智能人脸替换脸造梦厂在线网页版_人脸替换工具_智能换脸体验</title>
+<meta name="description" content="鞠婧祎ai智能人脸替换脸造梦厂在线网页版，提供智能人脸替换、造梦厂风格合成与在线换脸体验，支持素材上传与效果预览。">
+<meta name="keywords" content="鞠婧祎ai智能人脸替换脸造梦厂在线网页版,人脸替换,智能换脸,造梦厂,在线网页版">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"鞠婧祎AI智能人脸替换脸造梦厂在线网页版",
+  "url":"https://example.com/",
+  "description":"鞠婧祎ai智能人脸替换脸造梦厂在线网页版，提供智能人脸替换、造梦厂风格合成与在线换脸体验。",
+  "inLanguage":"zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"鞠婧祎AI智能人脸替换脸造梦厂在线网页版",
+  "url":"https://example.com/",
+  "sameAs":["https://example.com/#about"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1e3fae;
+  --brand-soft:#eaf0ff;
+  --accent:#ff6b8a;
+  --ink:#172033;
+  --muted:#5b6478;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(23,32,51,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid rgba(47,91,234,.45);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.8rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+  max-width:16rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:.6rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;flex:0 0 auto;
+}
+.logo-text{font-size:.9rem;line-height:1.25}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:.7rem;padding:.45rem .7rem;color:var(--brand-dark);font-weight:700;
+}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:.6rem;
+  color:var(--ink);font-size:.92rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#182a63 0%,#2f5bea 58%,#7a8ff5 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -35% auto;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;
+  padding:4.2rem 0 4rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.75rem);line-height:1.3;margin:0 0 1rem}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.9);margin:0 0 1.4rem;max-width:36rem}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;
+  padding:.28rem .85rem;font-size:.8rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid transparent;border-radius:999px;
+  padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(8px);
+  box-shadow:0 24px 48px rgba(10,20,60,.25);
+}
+.hero-card img{border-radius:14px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.14);border-radius:12px;padding:.6rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.02rem}
+.hero-stats span{font-size:.74rem;color:rgba(255,255,255,.82)}
+
+/* Sections */
+.section{padding:3.2rem 0}
+.section-alt{background:#fff}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#c9d6fa;box-shadow:0 16px 34px rgba(23,32,51,.12)}
+.card h3{margin:.35rem 0 .5rem;font-size:1.08rem}
+.card p{color:var(--muted);margin:0;font-size:.94rem}
+.card img{border-radius:12px;margin-bottom:.8rem}
+.icon-badge{
+  width:2.4rem;height:2.4rem;border-radius:.8rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+
+/* Tool demo */
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:1.3rem;
+}
+.tool-bar{
+  display:grid;grid-template-columns:1.2fr .8fr auto;gap:.65rem;align-items:center;
+  margin-bottom:1rem;
+}
+.tool-bar input[type="search"]{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:.7rem;
+  background:#fbfcff;
+}
+.tool-bar select{
+  width:100%;padding:.65rem .7rem;border:1px solid var(--line);border-radius:.7rem;background:#fbfcff;
+}
+.tool-actions{display:flex;gap:.55rem;flex-wrap:wrap}
+.btn-sm{padding:.55rem 1rem;font-size:.88rem;border-radius:.7rem}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark);text-decoration:none}
+.btn-line{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.demo-stage{
+  display:grid;grid-template-columns:1fr 1fr;gap:1rem;
+}
+.demo-pane{
+  border:1px dashed #b9c7ea;border-radius:14px;padding:.8rem;background:#fbfcff;
+}
+.demo-pane img{border-radius:10px}
+.demo-pane h4{margin:.6rem 0 .2rem;font-size:.95rem}
+.demo-pane p{margin:0;font-size:.82rem;color:var(--muted)}
+
+/* Tags + like */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.84rem;font-weight:600;color:var(--ink);
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Filter results */
+.filter-results{margin-top:1.1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
+.result-item{
+  border:1px solid var(--line);border-radius:14px;padding:.9rem;background:#fff;
+}
+.result-item h4{margin:0 0 .3rem;font-size:.98rem}
+.result-item p{margin:0;font-size:.86rem;color:var(--muted)}
+.empty-note{color:var(--muted);font-size:.9rem;margin-top:1rem}
+.hidden{display:none !important}
+
+/* FAQ */
+.faq{display:grid;gap:.65rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:.95rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .sign{color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+.faq-a[hidden]{display:none}
+
+/* Article list */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.article-card{display:flex;flex-direction:column}
+.article-meta{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.article-card .card-foot{
+  margin-top:auto;padding-top:.8rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fff0f4;border-color:var(--accent);color:#c9284b}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink);transition:all .2s ease;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#eef3ff,#fff4f7);
+  border:1px solid var(--line);border-radius:22px;
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.cta p{color:var(--muted);margin:0 0 1.1rem}
+.cta-side{display:grid;gap:.6rem}
+.cta-side .mini{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+  font-size:.88rem;color:var(--muted);
+}
+.cta-side .mini b{color:var(--ink)}
+
+/* Footer */
+.site-footer{background:#141c31;color:#c6d0e6;padding:2.6rem 0 1.2rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;color:#aeb9d3;margin:0 0 .5rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c6d0e6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#98a4c2;
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#172033;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,44,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:95;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:.6rem;padding:.3rem .65rem;font-weight:700;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;font-size:1.05rem;box-shadow:0 10px 24px rgba(47,91,234,.35);
+  opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .grid-3,.article-grid,.filter-results{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 12px 26px rgba(23,32,51,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2,.article-grid,.filter-results{grid-template-columns:1fr}
+  .tool-bar{grid-template-columns:1fr}
+  .demo-stage{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.4rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="鞠婧祎AI智能人脸替换脸造梦厂在线网页版首页">
+      <span class="logo-mark" aria-hidden="true">AI</span>
+      <span class="logo-text">鞠婧祎AI智能人脸替换脸造梦厂在线网页版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" class="nav-link">核心能力</a></li>
+        <li><a href="#tool" class="nav-link">在线体验</a></li>
+        <li><a href="#scenes" class="nav-link">应用场景</a></li>
+        <li><a href="#articles" class="nav-link">资讯解析</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#about" class="nav-link">品牌说明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">在线网页版 · 智能人脸替换 · 造梦厂风格合成</span>
+        <h1>鞠婧祎AI智能人脸替换脸造梦厂在线网页版</h1>
+        <p>围绕智能人脸替换与造梦厂风格合成，提供在线网页版的素材上传、风格选择、效果预览与结果管理体验。页面面向创作者、内容运营与影像爱好者，帮助快速理解人脸替换的基本流程与使用边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tool">立即体验在线预览</a>
+          <a class="btn btn-ghost" href="#features">了解核心能力</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="鞠婧祎AI智能人脸替换脸造梦厂在线网页版效果预览图" loading="lazy">
+        <div class="hero-stats">
+          <div><b>在线网页版</b><span>无需安装客户端</span></div>
+          <div><b>智能识别</b><span>人脸关键点分析</span></div>
+          <div><b>多场景</b><span>风格化合成体验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Features</span>
+        <h2>核心能力：围绕智能人脸替换的完整在线流程</h2>
+        <p>从素材准备到效果预览，鞠婧祎AI智能人脸替换脸造梦厂在线网页版把复杂的人脸替换过程拆解为清晰步骤，让在线网页版体验更直观、更可控。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>智能人脸识别与对齐</h3>
+          <p>对人像素材进行关键点定位与姿态对齐，减少角度偏差带来的错位感，为后续人脸替换提供稳定基础。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>造梦厂风格合成</h3>
+          <p>提供柔和、清透、舞台感等造梦厂风格预设，结合光影与肤色过渡，提升换脸后的整体协调度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>在线网页版实时预览</h3>
+          <p>无需安装客户端，在浏览器中完成素材上传、参数选择和效果对比，适合快速验证与内容创作前的试做。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>细节修复与边缘融合</h3>
+          <p>针对发际线、面部边缘、颈部过渡进行局部优化，降低拼接痕迹，让智能换脸画面更自然。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>多素材批量管理</h3>
+          <p>支持多个素材的命名、分类与对比查看，方便运营团队按项目整理人脸替换的候选方案。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>授权与合规提示</h3>
+          <p>在体验入口处提示肖像授权与内容合规要求，引导用户仅使用自有或已获授权的素材进行创作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="tool">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Online Demo</span>
+        <h2>在线体验区：筛选灵感、查看效果并记录偏好</h2>
+        <p>下方为前端交互演示，可按关键词筛选造梦厂风格方案、切换标签、记录点赞与收藏，体验在线网页版的操作反馈。</p>
+      </div>
+
+      <div class="tool">
+        <div class="tool-bar">
+          <label class="hidden" for="searchInput">搜索方案</label>
+          <input id="searchInput" type="search" placeholder="输入关键词筛选，例如：夜景、舞台、清新" aria-label="搜索造梦厂风格方案">
+          <label class="hidden" for="sortSelect">排序方式</label>
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="default">默认排序</option>
+            <option value="hot">按热度排序</option>
+            <option value="new">按上新排序</option>
+          </select>
+          <div class="tool-actions">
+            <button class="btn btn-sm btn-solid" id="filterBtn" type="button">开始筛选</button>
+            <button class="btn btn-sm btn-line" id="resetBtn" type="button">重置</button>
+          </div>
+        </div>
+
+        <div class="chips" id="tagChips" role="group" aria-label="风格标签筛选">
+          <button class="chip active" type="button" data-tag="全部">全部</button>
+          <button class="chip" type="button" data-tag="舞台">舞台</button>
+          <button class="chip" type="button" data-tag="夜景">夜景</button>
+          <button class="chip" type="button" data-tag="清新">清新</button>
+          <button class="chip" type="button" data-tag="复古">复古</button>
+          <button class="chip" type="button" data-tag="光影">光影</button>
+        </div>
+
+        <div class="filter-results" id="filterResults">
+          <article class="result-item" data-tag="舞台" data-hot="98" data-new="2026-11-28">
+            <h4>舞台聚光造梦方案</h4>
+            <p>适合舞台与演出现场素材，强化面部高光与轮廓层次。热度 98。</p>
+          </article>
+          <article class="result-item" data-tag="夜景" data-hot="92" data-new="2026-11-20">
+            <h4>夜景霓虹造梦方案</h4>
+            <p>适配城市夜景与霓虹背景，平衡冷暖色温。热度 92。</p>
+          </article>
+          <article class="result-item" data-tag="清新" data-hot="88" data-new="2026-12-01">
+            <h4>清新日光造梦方案</h4>
+            <p>自然光环境下的柔和过渡，适合日常人像与轻剧情短片。热度 88。</p>
+          </article>
+          <article class="result-item" data-tag="复古" data-hot="81" data-new="2026-11-12">
+            <h4>复古胶片造梦方案</h4>
+            <p>加入胶片颗粒与暖调还原，突出怀旧氛围。热度 81。</p>
+          </article>
+          <article class="result-item" data-tag="光影" data-hot="86" data-new="2026-11-30">
+            <h4>窗边侧光造梦方案</h4>
+            <p>利用侧光塑造立体感，适合室内近景人脸替换。热度 86。</p>
+          </article>
+          <article class="result-item" data-tag="舞台" data-hot="90" data-new="2026-12-02">
+            <h4>霓虹舞台合成方案</h4>
+            <p>结合舞台灯光与色彩叠加，适合短视频封面与海报试做。热度 90。</p>
+          </article>
+        </div>
+        <p class="empty-note hidden" id="emptyNote">没有找到匹配的方案，请尝试更换关键词或标签。</p>
+
+        <div class="demo-stage" style="margin-top:1.4rem">
+          <div class="demo-pane">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="造梦厂在线网页版人脸素材上传示意" loading="lazy">
+            <h4>素材上传</h4>
+            <p>上传清晰正面或微侧人像，系统将自动进行人脸关键点识别。</p>
+          </div>
+          <div class="demo-pane">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80" alt="鞠婧祎AI智能人脸替换脸造梦厂在线网页版合成结果示意" loading="lazy">
+            <h4>效果预览</h4>
+            <p>选择造梦厂风格后查看合成结果，并可切换对比原图与成片。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Scenarios</span>
+        <h2>应用场景：从内容试做到创意展示</h2>
+        <p>围绕鞠婧祎AI智能人脸替换脸造梦厂在线网页版，不同使用场景对素材、光线与风格预设的要求各不相同，合理选择能提升成品观感。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80" alt="短视频创作者使用造梦厂在线网页版进行人脸替换试做" loading="lazy">
+          <h3>短视频内容试做</h3>
+          <p>创作者上传自有素材，先以低分辨率快速预览造梦厂风格合成效果，再决定正式剪辑方向。在线网页版减少了本地部署成本，适合灵感验证与镜头测试。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="活动海报与人像视觉设计中使用智能换脸方案" loading="lazy">
+          <h3>活动海报与人像视觉</h3>
+          <p>在获得肖像授权的前提下，可用智能人脸替换进行海报风格探索，对比不同光影与色调的融合度，辅助视觉团队快速确定方向。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=80" alt="摄影工作室使用鞠婧祎AI智能人脸替换脸造梦厂在线网页版预览修图效果" loading="lazy">
+          <h3>摄影后期预览</h3>
+          <p>摄影师可在拍摄阶段用在线网页版预览换脸合成倾向，提前确认妆造与布光，减少后期往返修改的时间成本。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="品牌内容团队研究人脸替换与造梦厂风格合成规范" loading="lazy">
+          <h3>品牌内容规范研究</h3>
+          <p>品牌团队可借助在线预览理解不同风格预设的视觉差异，形成内部素材使用规范，确保智能换脸内容统一、可复用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="articles">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>资讯与解析：人脸替换的观察与经验</h2>
+        <p>以下内容围绕智能人脸替换、造梦厂风格合成与在线网页版的实践要点展开，帮助你更系统地理解工具表现与使用边界。</p>
+      </div>
+      <div class="article-grid">
+        <article class="card article-card" data-title="人脸替换前的素材准备要点">
+          <span class="article-meta">2026-11-26 · 素材指南</span>
+          <h3>人脸替换前的素材准备要点</h3>
+          <p>素材质量直接决定智能换脸的稳定度。建议选择光线均匀、面部无遮挡、分辨率充足的照片，并尽量保持视线方向一致。侧脸角度过大时，先补充正面参考图能显著减少错位。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="36" aria-pressed="false">点赞 <span class="like-num">36</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-title="造梦厂风格为什么强调光影融合">
+          <span class="article-meta">2026-11-18 · 风格解析</span>
+          <h3>造梦厂风格为什么强调光影融合</h3>
+          <p>造梦厂风格的吸引力来自氛围感，而氛围感的核心是光影统一。智能人脸替换后，若面部亮度与背景不一致，画面容易产生割裂。利用高光、阴影方向与色温对齐，可让合成更自然。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="28" aria-pressed="false">点赞 <span class="like-num">28</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-title="在线网页版相比客户端的使用差异">
+          <span class="article-meta">2026-12-01 · 工具观察</span>
+          <h3>在线网页版相比客户端的使用差异</h3>
+          <p>在线网页版的优势是即开即用、跨设备访问，适合快速预览与远程协作；本地客户端则在批量处理与硬件加速上更灵活。选择时应根据项目规模、网络环境与素材敏感程度综合判断。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="41" aria-pressed="false">点赞 <span class="like-num">41</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-title="智能换脸中的边缘过渡处理">
+          <span class="article-meta">2026-10-30 · 技术笔记</span>
+          <h3>智能换脸中的边缘过渡处理</h3>
+          <p>边缘过渡是判断合成自然度的关键。发际线、下颌线与颈部交界处若处理生硬，观众会直觉察觉。通过羽化蒙版、肤色匹配和局部锐化，可以有效减轻换脸痕迹。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="19" aria-pressed="false">点赞 <span class="like-num">19</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-title="人像授权与内容合规的基本提醒">
+          <span class="article-meta">2026-11-08 · 合规提示</span>
+          <h3>人像授权与内容合规的基本提醒</h3>
+          <p>使用人脸替换技术时，应确保素材来源合法且已获得清晰授权，不用于冒充、误导或侵犯他人权益。面向公众发布前，建议保留素材授权记录与制作过程说明。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="23" aria-pressed="false">点赞 <span class="like-num">23</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-title="提升造梦厂合成效率的三个习惯">
+          <span class="article-meta">2026-11-22 · 创作技巧</span>
+          <h3>提升造梦厂合成效率的三个习惯</h3>
+          <p>一是先做低分辨率试跑，确认构图与角度；二是固定命名规则，便于回看对比；三是把常用风格预设归档，减少重复调整。坚持这些习惯，在线网页版的工作流程会更顺畅。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-count="33" aria-pressed="false">点赞 <span class="like-num">33</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="btn btn-sm btn-line copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于鞠婧祎AI智能人脸替换脸造梦厂在线网页版的高频疑问，集中解答素材、效果与使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线网页版需要安装软件吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>不需要。页面中的在线体验区以浏览器交互为主，上传素材、选择造梦厂风格和查看预览都在网页内完成，适合快速试做与跨设备访问。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么样的素材更适合智能人脸替换？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>建议使用清晰、光线均匀、面部无遮挡的正面或微侧照片。若原图角度偏大，补充正面参考图有助于提升对齐准确度，减少合成错位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">造梦厂风格预设可以调整吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>可以。页面中的标签筛选用于快速定位风格方向，实际体验时可结合光影、色温与融合强度做进一步微调，以获得更贴合素材的效果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">人脸替换结果可以用于公开发布吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>请在拥有合法素材与肖像授权的前提下使用，并遵守平台内容规则与相关法律法规。不得用于冒充他人、误导公众或侵犯肖像权与隐私权。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面中的点赞与收藏会保存吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>当前演示的点赞、收藏与复制链接均为前端状态反馈，用于展示交互效果；刷新页面后状态会重置，便于反复体验不同操作。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>关于鞠婧祎AI智能人脸替换脸造梦厂在线网页版</h2>
+          <p>我们围绕智能人脸替换与造梦厂风格合成，整理在线网页版的使用方法、素材建议与效果观察。页面内容旨在帮助用户理解工具能力、提升创作效率，同时强调授权与合规的重要边界。无论你是短视频创作者、视觉设计师还是内容运营，都可以从清晰的流程说明中获得参考。</p>
+          <div class="tool-actions">
+            <button class="btn btn-solid" id="shareBtn" type="button">分享页面提示</button>
+            <button class="btn btn-line" id="reportBtn" type="button">提交反馈</button>
+            <button class="btn btn-line copy-link" type="button">复制页面链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <div class="mini"><b>在线网页版</b>：打开浏览器即可体验，适合快速预览。</div>
+          <div class="mini"><b>智能识别</b>：自动定位人脸关键点，辅助对齐与融合。</div>
+          <div class="mini"><b>造梦厂风格</b>：舞台、夜景、清新、复古、光影等多方向预设。</div>
+          <div class="mini"><b>合规提醒</b>：仅使用自有或已授权素材，尊重肖像与隐私。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>鞠婧祎AI智能人脸替换脸造梦厂在线网页版</h3>
+        <p>聚焦智能人脸替换与造梦厂风格合成的在线网页版体验，提供素材建议、效果预览与资讯解析，帮助创作者更高效地完成创意试做。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#tool">在线体验</a></li>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#articles">资讯解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">品牌说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合规声明</h3>
+        <p>请确保素材来源合法并取得肖像授权。智能人脸替换仅用于正当创作与展示，不得用于冒充、误导或侵权用途。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鞠婧祎AI智能人脸替换脸造梦厂在线网页版 · 内容仅供创意参考</span>
+      <span>页面更新时间：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="reportModal">关闭</button>
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>如果你对在线网页版的体验、内容或合规提示有建议，可以在此留下说明。提交后将展示反馈成功状态。</p>
+    <form id="reportForm">
+      <label for="reportText" style="display:block;margin:.8rem 0 .4rem;font-weight:700">反馈内容</label>
+      <textarea id="reportText" rows="4" style="width:100%;padding:.7rem;border:1px solid var(--line);border-radius:.7rem" placeholder="请描述你遇到的问题或建议" required></textarea>
+      <div class="tool-actions" style="margin-top:.8rem">
+        <button class="btn btn-sm btn-solid" type="submit">提交</button>
+        <button class="btn btn-sm btn-line" type="button" data-close="reportModal">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="shareModal">关闭</button>
+    <h3 id="shareTitle">分享页面</h3>
+    <p>可通过复制页面链接的方式分享给团队成员，一起查看鞠婧祎AI智能人脸替换脸造梦厂在线网页版的体验说明。</p>
+    <div class="tool-actions" style="margin-top:.8rem">
+      <button class="btn btn-sm btn-solid copy-link" type="button">复制链接</button>
+      <button class="btn btn-sm btn-line" type="button" data-close="shareModal">完成</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-link').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // Search + tag filter
+  var searchInput = document.getElementById('searchInput');
+  var sortSelect = document.getElementById('sortSelect');
+  var filterBtn = document.getElementById('filterBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var chips = document.querySelectorAll('#tagChips .chip');
+  var resultsWrap = document.getElementById('filterResults');
+  var items = Array.prototype.slice.call(resultsWrap.querySelectorAll('.result-item'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var text = (item.textContent + ' ' + item.dataset.tag).toLowerCase();
+      var tagOk = currentTag === '全部' || item.dataset.tag === currentTag;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      item.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('hidden', visible !== 0);
+    sortItems();
+  }
+  function sortItems(){
+    var mode = sortSelect.value;
+    var sorted = items.slice().sort(function(a,b){
+      if(mode === 'hot') return Number(b.dataset.hot) - Number(a.dataset.hot);
+      if(mode === 'new') return new Date(b.dataset.new) - new Date(a.dataset.new);
+      return 0;
+    });
+    sorted.forEach(function(el){ resultsWrap.appendChild(el); });
+  }
+  filterBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  sortSelect.addEventListener('change', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    sortSelect.value = 'default';
+    currentTag = '全部';
+    chips.forEach(function(c){ c.classList.toggle('active', c.dataset.tag === '全部'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentTag = chip.dataset.tag;
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter();
+    });
+  });
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = Number(btn.dataset.count);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // Favorites
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var isOpen = !panel.hidden;
+      panel.hidden = isOpen;
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      var sign = q.querySelector('.sign');
+      if(sign) sign.textContent = isOpen ? '+' : '−';
+    });
+  });
+
+  // Modals
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('open'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('open'); }
+  }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ mask.classList.remove('open'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){ reportBtn.addEventListener('click', function(){ openModal('reportModal'); }); }
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){ shareBtn.addEventListener('click', function(){ openModal('shareModal'); }); }
+  var reportForm = document.getElementById('reportForm');
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var text = document.getElementById('reportText').value.trim();
+      if(!text){
+        showToast('请先填写反馈内容');
+        return;
+      }
+      closeModal('reportModal');
+      reportForm.reset();
+      showToast('反馈已提交，感谢你的建议');
+    });
+  }
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Initial sort/show
+  applyFilter();
+})();
+</script>
+</body>
+</html>
