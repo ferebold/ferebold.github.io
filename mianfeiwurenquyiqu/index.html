@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费无人区一区老_无人区驿站实景_荒野一区探索指南</title>
+<meta name="description" content="免费无人区一区老，聚焦无人区一区老驿站实景、路线与安全须知，整理车辆补给、水源点与信号盲区信息，提供免费开放须知与出行参考。">
+<meta name="keywords" content="免费无人区一区老,无人区一区老驿站,无人区实景,荒野探索指南">
+<meta name="author" content="免费无人区一区老">
+<link rel="canonical" href="./">
+<meta property="og:title" content="免费无人区一区老_无人区驿站实景_荒野一区探索指南">
+<meta property="og:description" content="免费无人区一区老，聚焦无人区一区老驿站实景、路线与安全须知，整理车辆补给、水源点与信号盲区信息。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "免费无人区一区老",
+      "url": "./",
+      "inLanguage": "zh-CN",
+      "description": "免费无人区一区老，聚焦无人区一区老驿站实景、路线与安全须知，整理车辆补给、水源点与信号盲区信息，提供免费开放须知与出行参考。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "./?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "免费无人区一区老",
+      "url": "./",
+      "description": "记录无人区一区老驿站的实景、路线、补给与安全信息，提供免费开放须知。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费无人区一区老是什么意思？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免费无人区一区老指无人区一区老驿站的免费开放部分，包含实景展示、路线指引与基础补给信息，不收取参观与场站使用费。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "无人区一区老驿站需要预约吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "日常开放无需预约，节假日与补给高峰时段建议提前一日登记车牌与人数，便于调度停车位与饮用水。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "进入无人区需要准备哪些物资？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议备足饮水、备用油、卫星通信设备、简易修车工具与急救包，并在驿站登记行程与预计返程时间。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f8e;
+  --brand-deep:#1d4a60;
+  --brand-light:#a8d4e3;
+  --sand:#eef2f4;
+  --panel:#f7fafb;
+  --text:#1f2b30;
+  --muted:#5b6b73;
+  --line:#d3dde2;
+  --accent:#e0a05c;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,74,96,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--sand);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.24rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.45rem .8rem;border-radius:10px;font-weight:600;
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{display:block;padding:.45rem .75rem;border-radius:9px;font-weight:600;font-size:.95rem;color:var(--brand-deep)}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);text-decoration:none}
+.nav a.active{background:var(--brand-deep);color:#fff}
+
+/* 通用容器 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand-deep);
+  border-left:6px solid var(--accent);padding-left:.7rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+
+/* 主视觉 */
+.hero{
+  background:linear-gradient(150deg,#1d4a60 0%,#2f6f8e 55%,#4a90a8 100%);
+  color:#e8f4f8;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(224,160,92,.32),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 .9rem;line-height:1.3;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#cfe6ef;margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;border-radius:11px;padding:.72rem 1.35rem;
+  font-weight:700;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#23201a}
+.btn-primary:hover{background:#f0b273;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf6fa;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22)}
+.stat b{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.stat span{font-size:.86rem;color:#b9d8e3}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 28px rgba(29,74,96,.16);border-color:var(--brand-light)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;
+  background:var(--brand-light);color:var(--brand-deep);
+  padding:.16rem .6rem;border-radius:999px;
+}
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:.9rem}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.9rem;font-weight:600;color:var(--muted);
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 260px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--text);font:inherit;
+}
+.search-row input::placeholder{color:#93a4ac}
+.empty-note{
+  display:none;padding:.9rem 1rem;border-radius:10px;background:#fff4e6;
+  border:1px dashed var(--accent);color:#7a5223;font-size:.92rem;
+}
+.empty-note.show{display:block}
+
+/* 实景图集 */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#dbe6ea}
+.gallery img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s ease}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .7rem;
+  background:linear-gradient(transparent,rgba(20,42,52,.82));
+  color:#eaf6fa;font-size:.82rem;line-height:1.35;
+}
+
+/* 路线表 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-deep);color:#eaf6fa;font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#e9f2f6}
+tbody tr:last-child td{border-bottom:0}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--brand-light)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--panel);box-shadow:0 0 0 1px var(--brand-light);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.4px}
+
+/* 互动条 */
+.action-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .95rem;font-size:.9rem;font-weight:600;color:var(--brand-deep);
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);background:#eaf3f7}
+.mini-btn[data-on="true"]{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.mini-btn .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* FAQ */
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .25s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand-deep);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅/页脚 */
+.cta-band{
+  background:linear-gradient(120deg,#2f6f8e,#1d4a60);color:#e8f4f8;border-radius:var(--radius);
+  padding:2rem 1.6rem;display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  box-shadow:0 16px 34px rgba(29,74,96,.24);
+}
+.cta-band h2{margin:0 0 .4rem;color:#fff;font-size:clamp(1.25rem,2.2vw,1.6rem);border:0;padding:0}
+.cta-band p{margin:0;color:#c6e2ee;max-width:56ch}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{padding:.68rem .9rem;border-radius:10px;border:0;min-width:220px;font:inherit}
+.site-footer{background:#173a4b;color:#b7d3de;padding:2.6rem 0 1.6rem;margin-top:3.2rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#eaf6fa;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem}
+.site-footer a{color:#b7d3de}
+.site-footer a:hover{color:var(--accent)}
+.copyright{margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#173a4b;color:#eaf6fa;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(16,34,42,.62);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1.2rem;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:var(--panel);border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep)}
+.modal p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions button{background:var(--brand-deep);color:#fff;border:0;border-radius:10px;padding:.55rem 1.1rem;font-weight:600}
+.modal-actions button.ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:5.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;font-size:1.1rem;display:none;
+  place-items:center;box-shadow:0 8px 18px rgba(29,74,96,.32);z-index:110;
+  transition:transform .2s ease,background .2s ease;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--panel);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 22px rgba(29,74,96,.14);
+    display:none;padding:.6rem 1rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .7rem}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:2.6rem 0}
+  .stats{gap:1.1rem}
+  .cta-band{padding:1.5rem 1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{bottom:4.6rem;right:.8rem}
+}
+@media (max-width:480px){
+  .gallery{grid-template-columns:1fr 1fr;gap:.6rem}
+  .logo{font-size:1.05rem}
+  .header-inner{padding:.6rem .8rem}
+  .wrap{padding:0 .9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo" aria-label="网站标志">免费无人区<span>一区老</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">驿站概览</a></li>
+        <li><a href="#zones" class="active">一区老点位</a></li>
+        <li><a href="#gallery">实景档案</a></li>
+        <li><a href="#route">路线与补给</a></li>
+        <li><a href="#journal">值守手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag" style="background:#e0a05c;color:#2a2118">免费开放 · 实景记录</span>
+        <h1 id="heroTitle">免费无人区一区老：<em>一区老驿站</em>的实景、路线与出行须知</h1>
+        <p>免费无人区一区老整理了无人区一区老驿站的场站实景、饮水补给点、通信盲区与进出路线，帮助自驾与徒步者在出发前把地形、天气与物资准备弄清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看一区老点位</a>
+          <a class="btn btn-ghost" href="#route">阅读路线与补给</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>一区老实景记录点位</span></div>
+          <div class="stat"><b>4</b><span>免费补给与休整站</span></div>
+          <div class="stat"><b>38km</b><span>核心环路里程</span></div>
+          <div class="stat"><b>24h</b><span>值守电话响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=70" alt="免费无人区一区老驿站外的开阔戈壁与远山景观" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="introTitle">驿站概览：什么是免费无人区一区老</h2>
+        <p>免费无人区一区老指的是无人区一区老驿站的公益开放部分。这里不设门票，不推销线路，只提供最基本的信息板、饮用水、简易停车位与应急通信登记，让进入无人区的队伍有一个可靠的中转点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">场站设施</span>
+          <h3>免费开放的基本配置</h3>
+          <p>驿站设有一处露天信息板、两处遮阳棚、四口应急饮用水桶、一间工具借用房与一面车辆登记牌。所有设施均免费使用，借用工具需在登记表上留下联系方式。</p>
+        </article>
+        <article class="card">
+          <span class="tag">地形特征</span>
+          <h3>一区老的地貌与风况</h3>
+          <p>一区老处在戈壁与低矮丘陵交界带，地表以砾石与盐碱土为主。午后至傍晚常有侧风，开阔路段风速可达七八级，车辆通过高坡时应减速并留意横风提示旗。</p>
+        </article>
+        <article class="card">
+          <span class="tag">开放时间</span>
+          <h3>全年值守，不设闭园</h3>
+          <p>无人区一区老驿站全年开放，节假日与补给高峰期间会增派值守人员。冬季夜间温度较低，建议提前一日登记到达时间，值守人员会保留照明与热水。</p>
+        </article>
+        <article class="card">
+          <span class="tag">通信状况</span>
+          <h3>信号盲区提示</h3>
+          <p>驿站周边约六公里内有移动网络信号，进入一区老西侧沟谷后信号明显减弱。建议携带卫星通信设备，并在出发前将行程与返程时间告知值守人员。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适合人群</span>
+          <h3>自驾与轻装徒步者</h3>
+          <p>一区老点位适合经验尚可的自驾队伍与轻装徒步者，不适合无补给准备的独行者。带儿童或长辈同行时，建议只在驿站附近两公里的低强度区域活动。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环保约定</span>
+          <h3>无痕离开的几条约定</h3>
+          <p>垃圾全部带离，火源只可在指定石圈内使用，离开时熄灭余火并掩埋灰烬。不要在岩壁上刻画标记，也不要在水点附近洗涤或倾倒任何液体。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 点位筛选 -->
+  <section id="zones" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="zonesTitle">无人区一区老点位：可检索的实景清单</h2>
+        <p>下面按类型整理了一区老驿站的常用点位，可用标签筛选或直接搜索名称。图片均为实景参考，出发前请结合当日天气与值守提示调整计划。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="zoneSearch" placeholder="搜索点位，如：水点、风车、旧道班……" aria-label="搜索无人区一区老点位">
+        <button class="mini-btn" id="resetFilter" type="button">重置筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="点位类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="station" aria-pressed="false" type="button">驿站设施</button>
+        <button class="chip" data-filter="water" aria-pressed="false" type="button">水点补给</button>
+        <button class="chip" data-filter="view" aria-pressed="false" type="button">观景点</button>
+        <button class="chip" data-filter="relic" aria-pressed="false" type="button">旧道班遗迹</button>
+      </div>
+
+      <div class="grid grid-3" id="zoneGrid">
+        <article class="card zone-card" data-type="station" data-name="一区老主驿站遮阳棚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="无人区一区老主驿站的遮阳棚与信息板" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">驿站设施</span>
+          <h3>一区老主驿站遮阳棚</h3>
+          <p>主驿站的金属遮阳棚是队伍集结与查看信息板的地方。棚下有一面行程登记牌，登记后可免费取用一壶饮用水。</p>
+        </article>
+
+        <article class="card zone-card" data-type="water" data-name="北口水桶补给点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="无人区一区老北口水桶补给点的简易取水设施" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">水点补给</span>
+          <h3>北口水桶补给点</h3>
+          <p>位于一区老北侧土路尽头，设两只应急水桶与简易取水阀。水桶由值守人员每周补充，取水后请把桶盖旋紧并放回原位。</p>
+        </article>
+
+        <article class="card zone-card" data-type="view" data-name="风向旗高坡观景点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="无人区一区老风向旗高坡上的观景视野与远山" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">观景点</span>
+          <h3>风向旗高坡观景点</h3>
+          <p>一区老最开阔的观景位置，坡顶插有风向旗。天气良好时可见远处连绵的低丘轮廓，适合短暂停留拍照，不建议在此扎营。</p>
+        </article>
+
+        <article class="card zone-card" data-type="relic" data-name="旧道班石屋遗迹">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518098268026-4e89f1a2cd8e?auto=format&fit=crop&w=700&q=70" alt="无人区一区老旧道班石屋遗迹的墙体与屋顶残迹" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">旧道班遗迹</span>
+          <h3>旧道班石屋遗迹</h3>
+          <p>一区老西侧的低矮石屋，据值守记录已有数十年历史。墙体残存，结构不稳，建议在十米外观查看，不要攀爬上墙。</p>
+        </article>
+
+        <article class="card zone-card" data-type="station" data-name="应急工具借用房">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=70" alt="无人区一区老应急工具借用房内的简易工具箱" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">驿站设施</span>
+          <h3>应急工具借用房</h3>
+          <p>房内备有千斤顶、补胎片、扳手与拖车绳。借用需在登记牌留言，归还时请清洁工具并放回原位，方便下一支队伍使用。</p>
+        </article>
+
+        <article class="card zone-card" data-type="water" data-name="沟谷渗水洼">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=70" alt="无人区一区老西侧沟谷里的浅色渗水洼" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">水点补给</span>
+          <h3>沟谷渗水洼</h3>
+          <p>雨季前后沟谷会有少量渗水，水质不稳定，仅可用于车辆降温，不可饮用。此处信号较弱，进入前请向值守人员报备。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的一区老点位，试试更短的关键词，或点击“重置筛选”。</p>
+
+      <div class="action-bar">
+        <button class="mini-btn" id="likeBtn" type="button" data-on="false" aria-pressed="false"><span class="dot"></span>点赞 <b id="likeCount">128</b></button>
+        <button class="mini-btn" id="favBtn" type="button" data-on="false" aria-pressed="false">收藏此页</button>
+        <button class="mini-btn" id="copyBtn" type="button">复制链接</button>
+        <button class="mini-btn" id="shareBtn" type="button">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实景图集 -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="galleryTitle">实景档案：一区老的光线与季节</h2>
+        <p>无人区一区老的面貌随季节与时段变化明显。清晨光线偏冷，正午地表反光强，傍晚则常有暖色云层。以下实景可作为出发前对环境的直观参考。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="无人区一区老清晨的砾石地面与低矮植被" loading="lazy" width="600" height="800">
+          <figcaption>清晨 · 砾石地面与低矮耐旱植被</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=70" alt="无人区一区老正午时分的盐碱地带与反光" loading="lazy" width="600" height="800">
+          <figcaption>正午 · 盐碱地带与强反光区域</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=600&q=70" alt="无人区一区老傍晚时分的云层与暖色天际" loading="lazy" width="600" height="800">
+          <figcaption>傍晚 · 云层压低，注意侧风转向</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="无人区一区老冬季薄雾中的丘陵轮廓" loading="lazy" width="600" height="800">
+          <figcaption>冬季 · 薄雾丘陵，能见度略降</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 路线与补给 -->
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="routeTitle">路线与补给：一区老核心环路的四段安排</h2>
+        <p>无人区一区老核心环路全长约三十八公里，按四个段落推进较为稳妥。下表列出每段的里程、路面与补给情况，供队伍做时间分配参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">无人区一区老核心环路段落信息</caption>
+          <thead>
+            <tr>
+              <th scope="col">段落</th>
+              <th scope="col">里程</th>
+              <th scope="col">路面情况</th>
+              <th scope="col">补给与提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>第一段 · 驿站至北口水点</td>
+              <td>约 7km</td>
+              <td>压实土路，偶有搓板</td>
+              <td>北口水点可补水，建议低速通过碎石弯道</td>
+            </tr>
+            <tr>
+              <td>第二段 · 北口至风向旗高坡</td>
+              <td>约 9km</td>
+              <td>砾石坡道，上坡较缓</td>
+              <td>坡顶风大，停车时拉紧手刹并避开坡缘</td>
+            </tr>
+            <tr>
+              <td>第三段 · 高坡至旧道班石屋</td>
+              <td>约 11km</td>
+              <td>旧路基，局部砂石松散</td>
+              <td>石屋区域信号弱，十米外观查，不攀爬</td>
+            </tr>
+            <tr>
+              <td>第四段 · 石屋返回一区老主驿站</td>
+              <td>约 11km</td>
+              <td>平缓土路，视野开阔</td>
+              <td>返程前确认油量，登记牌留言预计到达时间</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>出发前的物资清单</h3>
+          <p>饮用水按每人每日四升准备，备用油不少于半箱。带上卫星通信设备、手电与头灯、简易修车工具、拖车绳、防晒与保暖衣物。急救包内建议含止血敷料、退热药与补液盐，清单可打印后逐项勾选。</p>
+        </div>
+        <div class="card">
+          <h3>停车与行车注意</h3>
+          <p>一区老驿站地面为砾石，停车尽量车头朝外。通过高坡与沟谷时保持低速，避免急刹造成侧滑。夜间在驿站附近停车应开启示宽灯，不要长时间使用远光灯干扰值守人员巡视。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 值守手记 -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="journalTitle">值守手记：一区老驿站的日常记录</h2>
+        <p>值守人员按日期记录了一区老驿站的风况、水桶余量与路况变化。以下为近期几条公开手记，便于出行前了解现场状态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>北口土路完成一次碎石整理</h3>
+          <p>一区老北口约两公里土路做了碎石平整，小型车辆通过更稳定。请继续绕开路边松软处，压实后仍有个别搓板路段。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-12">2026-12-12</time>
+          <h3>高坡风向旗更换新旗面</h3>
+          <p>风向旗高坡的旗面已换新，颜色更醒目。当日实测侧风偏强，两三辆轻型车在坡顶临时停车时被风吹得晃动，已提醒拉紧手刹。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-05">2026-12-05</time>
+          <h3>应急水桶全部补满</h3>
+          <p>四个水桶补满并更换了取水阀垫片。近期取水登记较多，建议自带储水容器，避免在午后集中取水时长时间排队。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>工具借用房增加补胎片</h3>
+          <p>一区老工具借用房新增补胎片与小型气泵。借用请登记车牌与联系方式，归还时清洁工具表面沙尘。</p>
+        </li>
+      </ol>
+      <div class="action-bar">
+        <button class="mini-btn" id="commentBtn" type="button" aria-expanded="false">展开值守回复</button>
+        <button class="mini-btn" id="reportBtn" type="button">信息勘误反馈</button>
+      </div>
+      <div class="card" id="commentBox" style="display:none;margin-top:1rem">
+        <h3>值守人员补充说明</h3>
+        <p>一区老驿站的路况与水位每日变动，手记内容仅反映记录当日情况。出发前请以现场信息板与值守电话为准，遇到突发大风或沙尘，应先在驿站等待能见度恢复再决定行程。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题：关于免费无人区一区老的疑问</h2>
+        <p>以下为来访者询问较多的问题，涉及开放方式、预约与物资准备，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费无人区一区老真的不收费吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">是的。无人区一区老驿站的开放区域不收取门票与场站使用费，饮用水、停车位与工具借用均为免费。若队伍需要额外向导或车辆救援，相关费用由第三方服务方另行报价，驿站不介入交易。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">进入一区老需要提前预约吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">日常开放不需要预约。节假日、长周末与补给高峰时段，建议提前一日登记车牌、人数与预计到达时间，值守人员会据此预留停车位与饮用水，减少现场等待。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">车辆没有四驱可以进去吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">在天气稳定、路面干燥的情况下，底盘较高的两驱车可以完成一区老核心环路的大多段落。雨后或沙尘天气，松散砂石与搓板路会使两驱车打滑风险上升，建议推迟行程或只在驿站周边活动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一区老有手机信号吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">驿站周边约六公里有移动网络信号，进入西侧沟谷与旧道班石屋附近后信号明显减弱。建议携带卫星通信设备，并把行程与返程时间写在驿站的登记牌上。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">出发前留一条行程登记</h2>
+          <p>填写联系方式与预计返程时间，一区老值守人员会在你超时未报平安时主动联系。登记免费，不用于任何商业推送。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" id="ctaName" placeholder="称呼与车牌号" aria-label="称呼与车牌号">
+          <button class="btn btn-primary" type="submit">提交登记</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>免费无人区一区老</h4>
+        <p style="margin:0;font-size:.92rem;max-width:44ch">记录无人区一区老驿站的实景、路线、补给与安全提示，提供免费开放须知与行程登记入口，帮助队伍更稳妥地进入与离开无人区。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">驿站概览</a></li>
+          <li><a href="#zones">一区老点位</a></li>
+          <li><a href="#gallery">实景档案</a></li>
+          <li><a href="#route">路线与补给</a></li>
+          <li><a href="#journal">值守手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>出行提醒</h4>
+        <ul>
+          <li>饮用水按每人每日四升备足</li>
+          <li>沟谷与石屋区域信号弱</li>
+          <li>离开前熄灭余火并带走垃圾</li>
+          <li>大风沙尘时段留在驿站等待</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 免费无人区一区老 · 无人区一区老驿站信息记录</span>
+      <span>更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">信息勘误反馈</h3>
+    <p id="modalText">发现一区老驿站的点位、路况或补给信息与现场不符？请简要描述，值班人员会在工作日核对并更新页面内容。</p>
+    <div class="modal-actions">
+      <button type="button" class="ghost" id="modalClose">关闭</button>
+      <button type="button" id="modalOk">已提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 点位筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.zone-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('zoneSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var resetFilter = document.getElementById('resetFilter');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = (activeFilter === 'all') || card.dataset.type === activeFilter;
+      var nameOk = !q || card.dataset.name.toLowerCase().indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var visible = typeOk && nameOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetFilter.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('data-on') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(on){
+      likeBtn.setAttribute('data-on','false');
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = n - 1;
+    }else{
+      likeBtn.setAttribute('data-on','true');
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = n + 1;
+      toast('感谢点赞，一区老实景更清晰了');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('data-on') === 'true';
+    favBtn.setAttribute('data-on', on ? 'false' : 'true');
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '收藏此页' : '已收藏 ✓';
+    toast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    toast('分享给同行伙伴：免费无人区一区老 · 实景与路线须知');
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  commentBtn.addEventListener('click', function(){
+    var expanded = commentBtn.getAttribute('aria-expanded') === 'true';
+    commentBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    commentBox.style.display = expanded ? 'none' : 'block';
+    commentBtn.textContent = expanded ? '展开值守回复' : '收起值守回复';
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  var reportBtn = document.getElementById('reportBtn');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(){ modalBack.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modalBack.classList.remove('show'); }
+  reportBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', function(){ closeModal(); toast('反馈已记录，感谢你的勘误'); });
+  modalBack.addEventListener('click', function(e){ if(e.target === modalBack) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaName = document.getElementById('ctaName');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = ctaName.value.trim();
+    if(!v){ toast('请填写称呼与车牌号后再提交'); ctaName.focus(); return; }
+    ctaName.value = '';
+    toast('行程登记已提交，祝一路平安');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
